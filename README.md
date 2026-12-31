@@ -73,7 +73,7 @@ Também podes utilizar o **Live Server** através do Visual Studio Code para exe
 
 Podes visitar o meu projeto através do seguinte endereço:
 
-[Ver Portfólio Online](https://davidlelozeca.github.io/projeto-portifolio/)
+[Ver Portfólio Online](https://davidlelozeca.github.io/projeto-portfolio/))
 
 ## 👨‍💻 Autor
 
