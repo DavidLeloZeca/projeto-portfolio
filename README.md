@@ -92,6 +92,5 @@ Estou continuamente a aprender, desenvolver novas competências e transformar id
 
 ---
 
-\<p align="center">
-&#x20; Desenvolvido com dedicação por \<strong>David Zeca\</strong> © 2026
-\</p>
+Desenvolvido com dedicação por \<strong>David Zeca\</strong> © 2026
+
